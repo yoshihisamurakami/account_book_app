@@ -1,5 +1,5 @@
 # ベースとなるイメージを指定
-FROM ruby:3.1.4
+FROM ruby:3.3.12
 
 # 必要なパッケージをインストール
 RUN apt-get update -qq && apt-get install -y \
