@@ -8,7 +8,7 @@ end
 ruby '3.3.12'
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
-gem 'rails', '7.2.1.1'
+gem 'rails', '8.1.4.1'
 
 # Use Puma as the app server
 gem 'puma', ">= 6.0.0"
